@@ -514,7 +514,7 @@ Database: '127.0.0.1/31164:employee', User: SYSDBA
 
 ![](pict/035_mnu_db_01.png)
 
-из панели инструментов
+либо из панели инструментов
 
 ![](pict/035_mnu_db_02.png)
 
