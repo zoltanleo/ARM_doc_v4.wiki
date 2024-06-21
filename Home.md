@@ -53,6 +53,7 @@
 		- [Местные манипуляции](#3863_mnu_patient_visit_treatment_manip)
 		- [Рекомендации](#3864_mnu_patient_visit_treatment_recom)	
 - [Общий список пациентов](#39_mnu_patient_total_list)
+- [Платежи](#3310_mnu_patient_payments)
 
 
 
