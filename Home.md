@@ -54,6 +54,8 @@
 		- [Рекомендации](#3864_mnu_patient_visit_treatment_recom)	
 - [Общий список пациентов](#39_mnu_patient_total_list)
 - [Платежи](#3310_mnu_patient_payments)
+- [Заметки](#3311_mnu_patient_notes)
+- [Поиск пациента](#3312_mnu_patient_find)
 
 
 
